@@ -1,0 +1,385 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi wishlist jijijija 67</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #050505;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* BACKGROUND */
+body::before {
+    content: "";
+    position: fixed;
+    width: 450px;
+    height: 450px;
+    background: red;
+    filter: blur(180px);
+    opacity: .13;
+    top: 20%;
+    left: 30%;
+    z-index: -1;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 65px 20px;
+    border-bottom: 1px solid #292929;
+}
+
+header h1 {
+    font-size: clamp(40px, 8vw, 85px);
+    font-weight: 900;
+    color: #ff002b;
+    letter-spacing: 7px;
+    text-shadow: 0 0 25px red;
+}
+
+header p {
+    margin-top: 15px;
+    color: #aaa;
+    letter-spacing: 5px;
+    font-size: 12px;
+}
+
+.tag {
+    display: inline-block;
+    margin-top: 25px;
+    border: 1px solid red;
+    padding: 10px 25px;
+    color: red;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+/* INTRO */
+.intro {
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.intro h2 {
+    font-size: 24px;
+    color: white;
+    letter-spacing: 3px;
+}
+
+.intro span {
+    color: red;
+}
+
+.intro p {
+    color: #888;
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+/* PRODUCTS */
+section {
+    max-width: 1250px;
+    margin: auto;
+    padding: 25px;
+}
+
+.section-title {
+    color: #ff002b;
+    font-size: 20px;
+    letter-spacing: 4px;
+    margin-bottom: 30px;
+    border-left: 4px solid red;
+    padding-left: 15px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #101010;
+    border: 1px solid #292929;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: .4s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: red;
+    box-shadow: 0 0 25px #ff002b55;
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    background: #171717;
+    padding: 10px;
+    transition: .4s;
+}
+
+.card:hover img {
+    transform: scale(1.07);
+}
+
+.info {
+    padding: 20px;
+}
+
+.category {
+    color: red;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.info h3 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.info p {
+    color: #888;
+    font-size: 12px;
+    line-height: 1.6;
+    min-height: 38px;
+}
+
+.link {
+    display: inline-block;
+    margin-top: 18px;
+    color: white;
+    text-decoration: none;
+    border: 1px solid red;
+    padding: 10px 15px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    transition: .3s;
+}
+
+.link:hover {
+    background: red;
+}
+
+button {
+    width: 100%;
+    padding: 11px;
+    margin-top: 15px;
+    background: #ff002b;
+    border: none;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    letter-spacing: 2px;
+    transition: .3s;
+}
+
+button:hover {
+    background: white;
+    color: black;
+}
+
+button.done {
+    background: #333;
+    color: #ff526c;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 50px 20px;
+    margin-top: 60px;
+    border-top: 1px solid #292929;
+    color: #777;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+footer span {
+    color: red;
+}
+
+/* FLOATING EFFECT */
+.float {
+    position: fixed;
+    color: red;
+    opacity: .25;
+    font-size: 24px;
+    pointer-events: none;
+    animation: float 5s infinite ease-in-out;
+    z-index: -1;
+}
+
+@keyframes float {
+    50% { transform: translateY(-30px) rotate(15deg); }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="float" style="top:20%;left:5%">✦</div>
+<div class="float" style="top:70%;right:5%">✦</div>
+
+<header>
+    <h1>VENUM</h1>
+    <p>Al quien le toque escoga bien porfis 67</p>
+    <div class="tag">Mi wishlist jijijija 67</div>
+</header>
+
+<div class="intro">
+    <h2>WISH<span>LIST.</span></h2>
+    <p>Este seria mi Wishlist.</p>
+</div>
+
+<section>
+
+<h2 class="section-title">01  MMA GLOVES</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="WhatsApp Image 2026-12-03 at 9.31.40 AM (1).jpeg" alt="MMA gloves">
+<div class="info">
+<div class="category">MMA EQUIPMENT</div>
+<h3>Guantes para mma sparring</h3>
+<p>Guantes de MMA para entrenamientos y sparring.</p>
+<a class="link" href="https://www.instagram.com/p/Df-DF67inxX/?img_index=6&fqnt=cWdyZDV5a2dlZ3Nr" target="_blank">VIEW PRODUCT ↗</a>
+<button onclick="mark(this)">♡ WANT IT</button>
+</div>
+</div>
+
+<div class="card">
+<img src="guantes jijija.jpg" alt="Venum MMA gloves">
+<div class="info">
+<div class="category">MMA EQUIPMENT</div>
+<h3>VENUM MMA GLOVES</h3>
+<p>Guantes para sparring de mma .</p>
+<a class="link" href="https://www.instagram.com/p/Df-DF67inxX/?img_index=6&fqnt=cWdyZDV5a2dlZ3Nr" target="_blank">VIEW PRODUCT ↗</a>
+<button onclick="mark(this)">♡ WANT IT</button>
+</div>
+</div>
+
+</div>
+</section>
+
+<section>
+
+<h2 class="section-title">02 / FIGHT SHORTS</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="WhatsApp Image 2026-12-03 at 9.31.40 AM.jpeg" alt="Training shorts">
+<div class="info">
+<div class="category">FIGHT CLOTHING</div>
+<h3>VENUM MMA FIGHT SHORTS</h3>
+<p>Shorts para entrenar MMa.</p>
+<a class="link" href="https://www.instagram.com/p/DgYpe3nCOuE/?jplx=MTFsMWZkZzR5czFtdA==" target="_blank">VIEW PRODUCT ↗</a>
+<button onclick="mark(this)">♡ WANT IT</button>
+</div>
+</div>
+
+<div class="card">
+<img src="WhatsApp Image 2026-12-03 at 9.31.40 AM.jpeg" alt="Training clothes">
+<div class="info">
+<div class="category">TRAINING</div>
+<h3>VENUM TRAINING SHORTS</h3>
+<p>Short para pelear.</p>
+<a class="link" href="https://www.instagram.com/p/DgYpe3nCOuE/?jplx=MTFsMWZkZzR5czFtdA==" target="_blank">VIEW PRODUCT ↗</a>
+<button onclick="mark(this)">♡ WANT IT</button>
+</div>
+</div>
+
+</div>
+</section>
+
+<section>
+
+<h2 class="section-title">03 / TRAINING T-SHIRTS</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="playerajijija.jpg" alt="Black t-shirt">
+<div class="info">
+<div class="category">VENUM CLOTHING</div>
+<h3>VENUM BLACK T-SHIRT</h3>
+<p>Playera MMa soy talla chica o S.</p>
+<a class="link" href="https://www.instagram.com/p/DgYpe3nCOuE/?jplx=MTFsMWZkZzR5czFtdA==" target="_blank">VIEW PRODUCT ↗</a>
+<button onclick="mark(this)">♡ WANT IT</button>
+</div>
+</div>
+
+<div class="card">
+<img src="playerajijija.jpg" alt="Sport shirt">
+<div class="info">
+<div class="category">TRAINING CLOTHING</div>
+<h3>VENUM TRAINING SHIRT</h3>
+<p>Playera MMA soy talla chica o talla S.</p>
+<a class="link" href="https://www.instagram.com/p/DgYpe3nCOuE/?jplx=MTFsMWZkZzR5czFtdA==" target="_blank">VIEW PRODUCT ↗</a>
+<button onclick="mark(this)">♡ WANT IT</button>
+</div>
+</div>
+
+</div>
+</section>
+
+<section>
+
+<h2 class="section-title">En resumen y lo más padre para mi </h2>
+
+<div class="products">
+
+<div class="card">
+<img src="playerajijija.jpg" alt="Sport clothing">
+<img src="WhatsApp Image 2026-12-03 at 9.31.40 AM.jpeg">
+<div class="info">
+<div class="category">MMA CLOTHING</div>
+<h3>VENUM RASHGUARD</h3>
+<p>La cosa que mas quiero y prefiero seria las playeritas muy padre para mi soy tacha chica o S.</p>
+<a class="link" href="https://www.instagram.com/fenixfightshop?fqnt=bnptcHNzN29sbTZz" target="_blank">VIEW PRODUCT ↗</a>
+<button onclick="mark(this)">♡ WANT IT</button>
+
+
+
+</div>
+</section>
+
+<footer>
+    jijijija. <span>♥</span>
+    <br><br>
+    MY WISHLIST • 2026
+</footer>
+
+<script>
+function mark(button) {
+    button.classList.toggle("done");
+
+    if (button.classList.contains("done")) {
+        button.innerHTML = "♥ GOT IT!";
+    } else {
+        button.innerHTML = "♡ WANT IT";
+    }
+}
+</script>
+
+</body>
+</html>
